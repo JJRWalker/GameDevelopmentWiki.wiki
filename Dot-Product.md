@@ -19,7 +19,7 @@ If the dot product of two vectors is exactly 1 or -1 then they are parallel.
 ### Which direction of rotation is it?
 If they fall between the values -1 and 1 you cannot tell exactly which way the vector is rotating without using a cross-product-like calculation.
 
-``
+```
 if (y*v2.x < x*v2.y)
 {
     clockwise
@@ -28,4 +28,4 @@ else
 {
     counter-clockwise
 }
-``
+```
