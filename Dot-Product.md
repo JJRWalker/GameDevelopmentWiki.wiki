@@ -29,3 +29,11 @@ else
     counter-clockwise
 }
 ```
+
+### Reflect a vector given a surface normal
+Using dot product you can get a vector as if it were reflected of the surface.
+```
+float Dot = sqrtf((v1.x * v2.x) + (v1.y * v2.y) + (v1.z * v2.z));
+
+vec3 OutVector = InVector - (2.0f * Dot * SurfaceNormal)
+```
